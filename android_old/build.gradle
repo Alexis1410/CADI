@@ -1,0 +1,18 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+def sharedBuildDir = rootProject.layout.buildDirectory.dir("../../build")
+
+subprojects { sub ->
+    sub.layout.buildDirectory = sharedBuildDir.map {
+        it.dir(sub.name)
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.layout.buildDirectory
+}

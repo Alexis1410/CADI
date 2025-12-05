@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444656640350",
+    "project_id": "cadiproyecto-54259",
+    "storage_bucket": "cadiproyecto-54259.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444656640350:android:949c270ebbce051d2a6fcf",
+        "android_client_info": {
+          "package_name": "com.example.cadi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS8VBLeQMP8dNrhlRS9k-TJGj52Wpi77c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
